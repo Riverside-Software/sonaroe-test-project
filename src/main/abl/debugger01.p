@@ -18,6 +18,14 @@ DEF VAR i3 AS INT EXTENT 10 NO-UNDO.
 // Should be caught by SQ secrets sensor
 define variable sqToken as character initial 'squ_30b8185f4f3d94e6c3ab4aa5df39da190533b0ac'.
 
+define variable m1 as memptr no-undo.
+m1 = md5-digest("data-to-hash").
+m1 = message-digest("sha-1", "data-to-hash").
+m1 = message-digest("sha-512", "data-to-hash").
+
+  // Not correctly indented
+  message "Hello, world!".
+
 i1 = 1.
 i2 = 10000000.
 c1 = "Test Unicode ắ Γ é à". // Unicode
